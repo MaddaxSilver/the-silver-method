@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use or build on this method, please cite it."
+title: "The Silver Method: Protecting photographers with a code carried by synthesized film grain"
+authors:
+  - family-names: Silver
+    given-names: Maddax
+date-released: 2026-11-21
+doi: 10.5281/zenodo.24411312
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.24411312"
+type: article
+keywords: [image watermarking, film grain synthesis, photo provenance, authorship verification]
